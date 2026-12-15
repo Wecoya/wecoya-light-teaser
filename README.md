@@ -1,0 +1,1 @@
+# wecoya-light-teaser\n\nPasswortgeschützte Vorabansicht (verschlüsselt). Kein Quellcode in diesem Repo.\n
